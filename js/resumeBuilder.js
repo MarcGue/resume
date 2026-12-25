@@ -17,102 +17,112 @@ var HTMLarticle = `<article class="p-3"></article>`;
 var HTMLbadge = `<span class="badge badge-default m-1 p-2">%data%</span>`;
 
 var resume = {
-    profile: `Ich bin ein versierter Softwareentwickler mit mehr als zehn Jahren Berufserfahrung in verschiedenen Themengebieten. 
-                Meine Schwerpunkte liegen in der Entwicklung von Softwaresystemen mit den gängigen Sprachen Java, sowie Javascript/Typescript.
-                <br><br>Meine Arbeitsweise ist gekennzeichnet durch Effizienz, Selbständigkeit und Sorgfalt, 
-                aber auch durch ein hohes Maß an Verantwortungsbewusstsein und Zuverlässigkeit. 
-                Gutes Analyse - und Urteilsvermögen gehören ebenso zu meinem Qualifikationsprofil wie Kreativität und Flexibilität.`,
+    profile: `Seit über 15 Jahren arbeite ich an der Schnittstelle von IT-Architektur, Beratung und technischer Führung im regulierten Banken- und Versicherungssektor – mit dem Fokus, Technologie und KI praxisnah im Unternehmensalltag einzusetzen.`,
     jobs: [{
-        title: 'Ausbildung zum IT-Systemkaufmann',
-        dates: '09/2007 - 07/2010',
-        companyName: 'Deutsche Telekom AG',
+        title: 'Technical Lead & Lead IT Consultant',
+        dates: '05/2018 - heute',
+        companyName: 'Cegeka Deutschland GmbH',
         description: `
         <p>
-            Bei der Deutschen Telekom AG absolivierte ich meine Ausbildung zum IT-Systemkaufmann. Durch mehrere halbjährliche Einsätze in den folgenden Resorts konnte unterschiedliche Erfahrungen aus der Praxis sammeln:
+            Technische Führung, Beratung und Projektumsetzung im Banken- und Versicherungssektor (DACH).
         </p>
         <ul>
-            <li>T-Systems - Assistent im Großkundenvertrieb</li>
-            <li>Technischer Service - Anschlussschaltung und Fehlerbehandlung</li>
-            <li>Telekom Shop - Vertrieb direkt am Kunden</li>
-            <li>Projektmanagement - Aufsetzen und befüllen eines internen Wikipedias</li>
+            <li>Technical Lead für eine interne KI-gestützte Plattform für Mitarbeiterprofile und Matching</li>
+            <li>Ehemals Technical Product Owner für den Value Stream „Document Management“ bei einer deutschen Bank</li>
+            <li>Architektur- und Delivery-Steuerung für digitale Versicherungsantragsstrecken (50 % schnellere Erstellung neuer Produkte)</li>
+            <li>Teamführung, Recruiting, Kundenmanagement und Mentoring von IT-Consultants</li>
         </ul>`
     }, {
-        title: 'Technischer Assistent',
-        dates: '07/2010 - 02/2011',
-        companyName: 'Deutsche Funkturm GmbH',
+        title: 'Software Engineer',
+        dates: '10/2016 - 04/2018',
+        companyName: 'adesso AG, Nürnberg',
         description: `
         <p>
-            Bei der Deutschen Funkturm GmbH habe ich als technischer Assistent im Rahmen meiner Tätigkeit folgende Aufgaben ausgeführt:
+            Bei der adesso AG war ich als Consultant in unterschiedlichen Projekten tätig. Im Rahmen dieser Tätigkeit habe ich folgende Projekte umgesetzt:
         </p>
         <ul>
-            <li>Verwaltung von Funktürmen und deren Standorte</li>
-            <li>Bereitstellung von Bauplänen für Neu- und Ausbau von Funktürmen</li>
-            <li>Datenpflege in SAP und diversen anderen EDV Programmen</li>
+            <li>Implementierung einer Softwarelösung zum Verwalten und Vertreiben von Mietwagen (J2EE, AngularJS, Javascript, Typo3, Docker)</li>
+            <li>Implementierung eines Callcenter Clients, mit dessen Hilfe eine Bank ihre telefonischen Kunden betreut (Spring, Apache Wicket)</li>
+            <li>Implementierung einer Plattform zum Verwalten von landwirtschaftlichen Betrieben (OSGi, Spring Boot, AngularJS, Docker)</li>
         </ul>`
     }, {
         title: 'Software Engineer',
         dates: '02/2011 - 10/2016',
-        companyName: 'Peak Solution GmbH',
+        companyName: 'Peak Solution GmbH, Nürnberg',
         description: `
         <p>
             Bei der Peak Solution GmbH war ich als Software Engineer im Geschäftsbereich Versuchs- und Messdatenmanagement tätig. Im Rahmen meiner Tätigkeit für die Kunden führte ich folgende Aufgaben aus:
         </p>
         <ul>
-            <li>Unterstützung beim Erstellen von Fachkonzepten und Softwarespezifiktaionen</li>
+            <li>Unterstützung beim Erstellen von Fachkonzepten und Softwarespezifikationen</li>
             <li>Implementierung von Softwarelösungen für Messdatenmanagement und Versuchsteileverwaltung mit Java, Eclipse RCP, OSGi, Hibernate, Spring, Swing, JavaEE, Vaadin, etc.</li>
             <li>Erstellen von Testkonzepten und Durchführen von Tests</li>
             <li>Inbetriebnahme von Lösungen</li>
             <li>Fehlerbeseitigung und Problembehandlung innerhalb von Softwarelösungen</li>
         </ul>`
     }, {
-        title: 'Senior Software Engineer',
-        dates: '10/2016 - 05/2018',
-        companyName: 'adesso AG',
+        title: 'Technischer Assistent',
+        dates: '07/2010 - 02/2011',
+        companyName: 'DFMG Deutsche Funkturm GmbH, Nürnberg',
         description: `
         <p>
-            Bei der adesso AG war ich als Consultant in unterschiedlichen Projekten tätig. Im Rahmen dieser Tätigkeit habe ich folgende Projekte umgesetzt: 
+            Bei der DFMG Deutsche Funkturm GmbH habe ich als technischer Assistent im Rahmen meiner Tätigkeit folgende Aufgaben ausgeführt:
         </p>
         <ul>
-            <li>Implementierung einer Softwarelösung zum Verwalten und Vertreiben von Mietwagen (J2EE, AngularJS, Javascript, Typo3, Docker)</li>
-            <li>Implementierung eines Callcenter Clients mit dessen Hilfe eine Bank ihre telefonischen Kunden betreut. (Spring, Apache Wicket)</li>
-            <li>Implementierung einer Plattform zum Verwalten von landwirtschaftlichen Betrieben. (OSGi, Spring Boot, AngularJS, Docker)</li>
-        </ul>`   
+            <li>Verwaltung von Funktürmen und deren Standorte</li>
+            <li>Bereitstellung von Bauplänen für Neu- und Ausbau von Funktürmen</li>
+            <li>Datenpflege in SAP und diversen anderen EDV-Programmen</li>
+        </ul>`
     }, {
-        title: 'Senior Software Engineer',
-        dates: '05/2018 - heute',
-        companyName: 'Cegeka Deutschland GmbH',
+        title: 'IT-Systemkaufmann (Ausbildung)',
+        dates: '09/2007 - 07/2010',
+        companyName: 'Deutsche Telekom AG, Nürnberg',
         description: `
         <p>
-          Bei der Cegeka Deutschland GmbH bin ich als Consultant in unterschiedlichen Projekten tätig. Im Rahmen dieser Tätigkeit habe ich in folgenden Projekten sowohl Architekturen, Konzepte und Implementierungen umgesetzt:
+            Bei der Deutschen Telekom AG absolvierte ich meine Ausbildung zum IT-Systemkaufmann. Durch mehrere halbjährliche Einsätze in den folgenden Ressorts konnte ich unterschiedliche Erfahrungen aus der Praxis sammeln:
         </p>
         <ul>
-          <li>Plattform zum Verwalten von Mitarbeiterprofilen</li>
-          <li>Kundenportal für diverse Versicherungsprodukte</li>
-          <li>Digitale Antragsstrecke für eine Krebsversicherung</li>
-          <li>Digitale Antragsstrecke für eine Risikolebensversicherung</li>
-          <li>Microfrontend Applikation zum Verwalten von Stromspeichern</li>
-          <li>Digitalen Antragsstrecke für eine Grundfähigkeitsversicherung</li>
-          <li>Dokumentengenerator für Vorsorgedokumente</li>
-          <li>Plattform zum Verwalten von Verträgen</li>
-        </ul>
-        `
-    }, {
-        title: 'Team Lead Berlin',
-        dates: '01/2019 - heute',
-        companyName: 'Cegeka Deutschland GmbH',
-        description: `
-        <p>
-          Bei der Cegeka Deutschland GmbH bin ich für den Aufbau eines neuen Standorts in Berlin zuständig.
-        </p>
-        <ul>
-          <li>Aufbau einer Niederlassung in Berlin</li>
-          <li>Betreuung von Bestandskunden, sowie Neukundenaquise</li>
-          <li>Betreuung und Verwaltung der Angestellten für Berlin</li>
-        `
+            <li>T-Systems - Assistent im Großkundenvertrieb</li>
+            <li>Technischer Service - Anschlussschaltung und Fehlerbehandlung</li>
+            <li>Telekom Shop - Vertrieb direkt am Kunden</li>
+            <li>Projektmanagement - Aufsetzen und Befüllen eines internen Wikis</li>
+        </ul>`
     }],
     trainings: [{
-        title: 'Geprüfter Java Entwickler in HAF',
-        dates: '08/2010 - 08/2011',
+        title: 'Certified ScrumMaster (CSM)',
+        dates: '2018',
+        companyName: 'Scrum Alliance',
+        description: `
+        <p>Zertifizierung zum Certified ScrumMaster (CSM).</p>`
+    }, {
+        title: 'Blockchain Developer Nanodegree',
+        dates: '2021',
+        companyName: 'Udacity',
+        description: `
+        <p>Abzuschließende Projekte des Nanodegrees:</p>
+        <ul>
+            <li>Notaryservice - Basic Blockchain knowledge</li>
+            <li>SupplyChain - From the bean to Coffee</li>
+            <li>Flightsurety - Flight insurance</li>
+            <li>RealEstate - NFT's for Real Estate</li>
+        </ul>`
+    }, {
+        title: 'Front-End Web Developer Nanodegree',
+        dates: '2017',
+        companyName: 'Udacity',
+        description: `
+        <p>Abzuschließende Projekte des Nanodegrees:</p>
+        <ul>
+            <li>Erstellen einer Portfolio Seite</li>
+            <li>Erstellen eines Online Lebenslaufs</li>
+            <li>Erstellen eines Arcade Game Klons</li>
+            <li>Optimierung einer Website</li>
+            <li>Erstellen einer Nachbarschaftskarte</li>
+            <li>Schreiben von Tests eines Feed Readers</li>
+        </ul>`
+    }, {
+        title: 'Geprüfter Java Entwickler',
+        dates: '2010 - 2011',
         companyName: 'Hamburger Akademie für Fernstudien',
         description: `
         <ul>
@@ -123,79 +133,33 @@ var resume = {
             <li>Praktische Fallstudie "Applikationsentwicklung"</li>
             <li>Praktische Fallstudie "Datenbankanbindung"</li>
         </ul>`
-    }, {
-        title: 'Front-End Web Developer Nanodegree',
-        dates: '02/2017 - 05/2017',
-        companyName: 'Udacity Inc.',
-        description: `
-        <p>Abzuschließende Projekte des Nanodegrees:</p>
-        <ul>
-            <li>Erstellen einer Portfolio Seite</li>
-            <li>Erstellen eines Online Lebenslauf</li>
-            <li>Erstellen eines Arcade Game Klons</li>
-            <li>Optimisierung einer Website</li>
-            <li>Erstellen einer Nachbarschaftskarte</li>
-            <li>Schreiben von Tests eines Feed Readers</li>
-        </ul>`,
-        description_en: 'Become a Front-End Web Developer by completing a variety of projects:<br>- Build a Portfolio Site<br>- Online Resume<br>- Classic Arcade Game Clone<br>- Website Optimization<br>- Neighborhood Map<br>- Feed Reader Testing'
-    }, {
-        title: 'Blockchain Developer Nanodegree',
-        dates: '05/2021 - 08/2021',
-        companyName: 'Udacity Inc.',
-        description: `
-        <p>Abzuschließende Projekte des Nanodegrees:</p>
-        <ul>
-            <li>Notaryservice - Basic Blockchain knowledge</li>
-            <li>SupplyChain - From the bean to Coffee</li>
-            <li>Flightsurety - Flight insurance</li>
-            <li>RealEstate - NFT's for Real Estate</li>
-        </ul>`,
-        description_en: ''
     }],
     frameworks: [
-        'React', 
-        'Next.js', 
-        'Tanstack',
-        'Tailwind CSS',
-        'Redux',
-        'NX Monorepo',
-        'Vue',
-        'Angular',
-        'NGRX',
-        'NestJS',
-        'Spring Boot',
-        'Spring',
-        'Hibernate',
-        'JUnit',       
-        'Material UI',
+        'IT Strategy & Technology Leadership',
+        'AI Transformation & Agent Workflows',
+        'Enterprise Architecture',
+        'Technical Product Ownership',
+        'Banking & Insurance IT (DACH)',
+        'Agile Delivery (Scrum, Kanban)'
     ],
     tools: [
-        'Visual Studio Code',      
-        'IntelliJ',
-        'Eclipse',      
-        'Xcode',
-        'Azure',
+        'OpenAI',
+        'Claude',
+        'Grok',
+        'n8n',
         'AWS',
-        'GitHub Actions',
-        'Jenkins',
-        'Maven',
-        'Gradle',
-        'Git',
-        'Docker',
-        'Kubernetes',
-        'Node.js',
-        'Bower',
-        'Grunt',
-        'SVN',
-        'Ant'
-    ], 
+        'GCP',
+        'Azure',
+        'Scrum',
+        'Kanban'
+    ],
     displayWork: function () {
         resume.jobs.forEach(function (job) {
             var formattedWorkArticle = HTMLworkArticle.replace('%workTitle%', job.title);
             formattedWorkArticle = formattedWorkArticle.replace('%workDates%', job.dates);
             formattedWorkArticle = formattedWorkArticle.replace('%workCompanyName%', job.companyName);
             formattedWorkArticle = formattedWorkArticle.replace('%workDescription%', job.description);
-            $('#work h2').after(formattedWorkArticle);
+            $('#work').append(formattedWorkArticle);
         });
     },
     displayEducation: function () {
@@ -204,7 +168,7 @@ var resume = {
             formattedEducationArticle = formattedEducationArticle.replace('%educationDates%', training.dates);
             formattedEducationArticle = formattedEducationArticle.replace('%educationCompanyName%', training.companyName);
             formattedEducationArticle = formattedEducationArticle.replace('%educationDescription%', training.description);
-            $('#education h2').after(formattedEducationArticle);
+            $('#education').append(formattedEducationArticle);
         });
     },
     displayFrameworks: function () {

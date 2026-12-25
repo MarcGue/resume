@@ -81,6 +81,11 @@
         color: #fff;
         cursor: pointer;
     }
+    .header .headline,
+    .header .headline small {
+        color: #d7dee0;
+        white-space: normal;
+    }
     .section-header {
         border-bottom: 1px solid #eee;
     }
