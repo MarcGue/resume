@@ -76,14 +76,25 @@ h1 {
 
 .contact li {
     display: flex;
-    align-items: flex-start;
+    align-items: center;
     gap: 0.7rem;
 }
 
+.contact li:last-child {
+    align-items: flex-start;
+}
+
 .contact i {
-    width: 1.1rem;
-    margin-top: 0.25rem;
+    flex: 0 0 1.25rem;
+    width: 1.25rem;
+    font-size: 1.15rem;
+    line-height: 1;
+    text-align: center;
     color: #c5d0e4;
+}
+
+.contact li:last-child i {
+    margin-top: 0.3rem;
 }
 
 .contact a,
@@ -202,9 +213,7 @@ h1 {
     margin-top: 0.28rem;
 }
 
-.badge-list,
-#frameworks article,
-#tools article {
+.badge-list {
     display: flex;
     flex-wrap: wrap;
     gap: 0.45rem;
@@ -255,10 +264,19 @@ h1 {
     letter-spacing: 0.08em;
 }
 
+.network-list li {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+}
+
 .network-list a {
     color: var(--navy);
     text-decoration: none;
     font-weight: 600;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
 }
 
 .network-list a:hover,

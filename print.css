@@ -92,6 +92,13 @@
         margin-top: 4mm;
     }
 
+    .section-header,
+    h2,
+    h3 {
+        break-after: avoid;
+        page-break-after: avoid;
+    }
+
     .section-header {
         color: #1B2A4A !important;
         border-bottom-color: #1B2A4A;
@@ -102,9 +109,21 @@
     .cert-list li,
     .language-list li,
     .network-list li,
-    .badge {
+    .badge,
+    #education .section-header {
         break-inside: avoid;
         page-break-inside: avoid;
+    }
+
+    #education {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    #education .section-header,
+    #education .entry:first-of-type {
+        break-after: avoid;
+        page-break-after: avoid;
     }
 
     .entry h3,

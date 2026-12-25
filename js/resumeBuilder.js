@@ -12,10 +12,6 @@ var HTMLeducationArticle = `<article class="entry">
                                 <div class="entry-body">%educationDescription%</div>
                             </article>`;
 
-var HTMLarticle = `<article class="badge-list"></article>`;
-
-var HTMLbadge = `<span class="badge">%data%</span>`;
-
 var resume = {
     profile: `Seit über 15 Jahren arbeite ich an der Schnittstelle von IT-Architektur, Beratung und technischer Führung im regulierten Banken- und Versicherungssektor – mit dem Fokus, Technologie und KI praxisnah im Unternehmensalltag einzusetzen.`,
     jobs: [{
@@ -134,25 +130,6 @@ var resume = {
             <li>Praktische Fallstudie "Datenbankanbindung"</li>
         </ul>`
     }],
-    frameworks: [
-        'IT Strategy & Technology Leadership',
-        'AI Transformation & Agent Workflows',
-        'Enterprise Architecture',
-        'Technical Product Ownership',
-        'Banking & Insurance IT (DACH)',
-        'Agile Delivery (Scrum, Kanban)'
-    ],
-    tools: [
-        'OpenAI',
-        'Claude',
-        'Grok',
-        'n8n',
-        'AWS',
-        'GCP',
-        'Azure',
-        'Scrum',
-        'Kanban'
-    ],
     displayWork: function () {
         resume.jobs.forEach(function (job) {
             var formattedWorkArticle = HTMLworkArticle.replace('%workTitle%', job.title);
@@ -170,27 +147,11 @@ var resume = {
             formattedEducationArticle = formattedEducationArticle.replace('%educationDescription%', training.description);
             $('#education').append(formattedEducationArticle);
         });
-    },
-    displayFrameworks: function () {
-        $('#frameworks h2').after(HTMLarticle);
-        resume.frameworks.forEach(function (framework) {
-            var formattedFramework = HTMLbadge.replace('%data%', framework);
-            $('#frameworks article').append(formattedFramework);
-        });
-    },
-    displayTools: function () {
-        $('#tools h2').after(HTMLarticle);
-        resume.tools.forEach(function (tool) {
-            var formattedTool = HTMLbadge.replace('%data%', tool);
-            $('#tools article').append(formattedTool);
-        });
     }
 };
 
 resume.displayWork();
 resume.displayEducation();
-resume.displayFrameworks();
-resume.displayTools();
 
 $('#print-resume').on('click', function () {
     window.print();
