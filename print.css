@@ -1,92 +1,133 @@
+@page {
+    size: A4;
+    margin: 12mm 12mm 14mm;
+}
+
 @media print {
+    html,
     body {
-        font-family: 'Montserrat', sans-serif;
-        font-size: 0.8rem;
+        background: #fff !important;
+        color: #1a1f2b !important;
+        font-size: 10.5pt;
+        line-height: 1.45;
         -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
     }
-    h1 {
-        font-size: 1.25rem;
-    }
-    h2 {
-        font-size: 1.2rem;
-    }
-    h3 {
-        font-size: 1.15rem;
-    }
-    h4 {
-        font-size: 1rem;
-    }
-    h5 {
-        font-size: 0.95rem;
-    }
-    h6 {
-        font-size: 0.9rem;
-    }
-    .col-md-1,
-    .col-md-2,
-    .col-md-3,
-    .col-md-4,
-    .col-md-5,
-    .col-md-6,
-    .col-md-7,
-    .col-md-8,
-    .col-md-9,
-    .col-md-10,
-    .col-md-11,
-    .col-md-12 {
-        float: left;
-    }
-    .col-md-12 {
+
+    .page {
         width: 100%;
+        margin: 0;
     }
-    .col-md-11 {
-        width: 91.66666667%;
+
+    .print-btn,
+    .print-btn * {
+        display: none !important;
     }
-    .col-md-10 {
-        width: 83.33333333%;
+
+    .hero,
+    .card {
+        box-shadow: none !important;
+        border-radius: 0;
     }
-    .col-md-9 {
-        width: 75%;
+
+    .hero {
+        background: #fff !important;
+        color: #1B2A4A !important;
+        border-bottom: 2px solid #1B2A4A;
+        padding: 0 0 8mm;
+        display: grid;
+        grid-template-columns: 1.4fr 0.9fr;
+        gap: 4mm 8mm;
     }
-    .col-md-8 {
-        width: 66.66666667%;
+
+    .eyebrow,
+    .headline,
+    .contact i,
+    .contact a,
+    .contact address {
+        color: #1B2A4A !important;
     }
-    .col-md-7 {
-        width: 58.33333333%;
+
+    h1 {
+        font-size: 20pt;
+        color: #1B2A4A;
     }
-    .col-md-6 {
-        width: 50%;
+
+    .headline {
+        font-size: 10pt;
     }
-    .col-md-5 {
-        width: 41.66666667%;
+
+    .contact {
+        margin-top: 0;
+        gap: 1.5mm;
     }
-    .col-md-4 {
-        width: 33.33333333%;
+
+    .contact a {
+        min-height: 0;
     }
-    .col-md-3 {
-        width: 25%;
+
+    .layout {
+        display: grid;
+        grid-template-columns: 1.55fr 0.85fr;
+        gap: 6mm;
+        margin-top: 6mm;
     }
-    .col-md-2 {
-        width: 16.66666667%;
+
+    .card {
+        background: #fff !important;
+        border: 0;
+        padding: 0 0 4mm;
+        break-inside: auto;
+        page-break-inside: auto;
     }
-    .col-md-1 {
-        width: 8.33333333%;
+
+    .sidebar .card {
+        break-inside: avoid;
+        page-break-inside: avoid;
     }
-    .header {
-        background-color: #2f393b;
-        color: #fff;
+
+    .card + .card,
+    .primary .card + .card,
+    .sidebar .card + .card {
+        margin-top: 4mm;
     }
-    .header a {
-        text-decoration: none;
-        color: #fff;
-        cursor: pointer;
-    }
-    .header .headline,
-    .header .headline small {
-        color: #d7dee0;
-        white-space: normal;
-    }
+
     .section-header {
-        border-bottom: 1px solid #eee;
+        color: #1B2A4A !important;
+        border-bottom-color: #1B2A4A;
+        font-size: 10pt;
+    }
+
+    .entry,
+    .cert-list li,
+    .language-list li,
+    .network-list li,
+    .badge {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .entry h3,
+    .entry-org,
+    .network-list a,
+    .stars {
+        color: #1B2A4A !important;
+    }
+
+    .entry-dates,
+    .profile-text,
+    .entry-body {
+        color: #1a1f2b !important;
+    }
+
+    a {
+        color: #1a1f2b !important;
+        text-decoration: none !important;
+    }
+
+    .badge {
+        background: #eef2f7 !important;
+        color: #1B2A4A !important;
+        border: 1px solid #d5dbe6;
     }
 }

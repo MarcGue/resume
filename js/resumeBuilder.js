@@ -1,20 +1,20 @@
-var HTMLworkArticle = `<article class="p-3">
+var HTMLworkArticle = `<article class="entry">
                             <h3>%workTitle%</h3>
-                            <h5 class="text-muted">%workDates%</h5>
-                            <h6 class="text-muted mb-4">%workCompanyName%</h6>
-                            <p>%workDescription%</p>
+                            <p class="entry-dates">%workDates%</p>
+                            <p class="entry-org">%workCompanyName%</p>
+                            <div class="entry-body">%workDescription%</div>
                        </article>`;
 
-var HTMLeducationArticle = `<article class="p-3">
+var HTMLeducationArticle = `<article class="entry">
                                 <h3>%educationTitle%</h3>
-                                <h5 class="text-muted">%educationDates%</h5>
-                                <h6 class="text-muted mb-4">%educationCompanyName%</h6>
-                                <p>%educationDescription%</p>
+                                <p class="entry-dates">%educationDates%</p>
+                                <p class="entry-org">%educationCompanyName%</p>
+                                <div class="entry-body">%educationDescription%</div>
                             </article>`;
 
-var HTMLarticle = `<article class="p-3"></article>`;
+var HTMLarticle = `<article class="badge-list"></article>`;
 
-var HTMLbadge = `<span class="badge badge-default m-1 p-2">%data%</span>`;
+var HTMLbadge = `<span class="badge">%data%</span>`;
 
 var resume = {
     profile: `Seit über 15 Jahren arbeite ich an der Schnittstelle von IT-Architektur, Beratung und technischer Führung im regulierten Banken- und Versicherungssektor – mit dem Fokus, Technologie und KI praxisnah im Unternehmensalltag einzusetzen.`,
@@ -191,3 +191,7 @@ resume.displayWork();
 resume.displayEducation();
 resume.displayFrameworks();
 resume.displayTools();
+
+$('#print-resume').on('click', function () {
+    window.print();
+});

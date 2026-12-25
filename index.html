@@ -3,205 +3,159 @@
 
 <head>
     <meta charset="UTF-8">
-    <!-- Make sure that there is a correct scaling on mobile -->
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <!-- Make sure Internet Explorer should use the best engine -->
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <title>Lebenslauf - Marc Wissenbach</title>
-    <link href="https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet">
-    <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-alpha.6/css/bootstrap.min.css" integrity="sha384-rwoIResjU2yc3z8GV/NPeZWAv56rSmLldC3R/AZzGRnGxQQKnKkoFVhFQhNUwEyJ"
-        crossorigin="anonymous">
-    <!-- Font Awesome CSS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="styles.css" media="screen">
+    <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="print.css" media="print">
 </head>
 
 <body>
-    <div class="container">
-        <div class="row header p-3">
-            <div class="col-xs-12 col-sm-12 col-md-7 mt-4">
-                <h1 class="text-uppercase">Marc Wissenbach</h1>
-                <h4 class="headline"><small>IT Leadership &amp; AI Transformation | Technical Lead | Banking &amp; Insurance | Enterprise Architecture &amp; Delivery</small></h4>
+    <div class="page">
+        <header class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">Lebenslauf</p>
+                <h1>Marc Wissenbach</h1>
+                <p class="headline">IT Leadership &amp; AI Transformation | Technical Lead | Banking &amp; Insurance | Enterprise Architecture &amp; Delivery</p>
             </div>
-            <div class="col-xs-12 col-sm-12 col-md-5 mt-4">
-                <ul class="fa-ul">
-                    <li class="px-2 pb-2"><i class="fa-li fa fa-envelope pl-2 pb-2"></i><a href="mailto:marc.guennel@googlemail.com">marc.guennel@gmail.com</a></li>
-                    <li class="px-2 pb-2"><i class="fa-li fa fa-mobile pl-2 pb-2"></i>+49 151 58719143</li>
-                    <li class="px-2"><i class="fa-li fa fa-map-marker pl-2"></i>
-                        <address>
-                            Johannisthaler Chaussee 289<br> 12351 Berlin
-                        </address>
-                    </li>
-                </ul>
-            </div>
-        </div>
-        <div class="row">
-            <div class="col-xs-12 col-sm-12 col-md-7">
-                <div class="row">
-                    <div class="col">
-                        <section class="mt-4">
-                            <h2 class="text-uppercase section-header">
-                                <i class="fa fa-user fa-fw" aria-hidden="true"></i> Profil
-                            </h2>
-                            <p class="p-3">Seit über 15 Jahren arbeite ich an der Schnittstelle von IT-Architektur, Beratung und technischer Führung im regulierten Banken- und Versicherungssektor – mit dem Fokus, Technologie und KI praxisnah im Unternehmensalltag einzusetzen.</p>
-                        </section>
-                    </div>
-                </div>
-                <div class="row">
-                    <div class="col">
-                        <section id="work" class="mt-4">
-                            <h2 class="text-uppercase section-header">
-                                <i class="fa fa-building fa-fw" aria-hidden="true"></i> Berufliches
-                            </h2>
-                        </section>
-                    </div>
-                </div>
-                <div class="row">
-                    <div class="col">
-                        <section id="education" class="mt-4">
-                            <h2 class="text-uppercase section-header">
-                                <i class="fa fa-university fa-fw" aria-hidden="true"></i> Weiterbildungen
-                            </h2>
-                        </section>
-                    </div>
-                </div>
-            </div>
-            <div class="col-xs-12 col-sm-12 col-md-5">
-                <section class="row mt-4">
-                    <div class="col">
-                        <h2 class="text-uppercase section-header">
-                            <i class="fa fa-keyboard-o fa-fw" aria-hidden="true"></i> Kompetenzen
-                        </h2>
-                        <article class="p-3">
-                            <span class="badge badge-default m-1 p-2">IT Strategy &amp; Technology Leadership</span>
-                            <span class="badge badge-default m-1 p-2">AI Transformation &amp; Agent Workflows (OpenAI, Claude, Grok, n8n)</span>
-                            <span class="badge badge-default m-1 p-2">Enterprise Architecture</span>
-                            <span class="badge badge-default m-1 p-2">Technical Product Ownership</span>
-                            <span class="badge badge-default m-1 p-2">Banking &amp; Insurance IT (DACH)</span>
-                            <span class="badge badge-default m-1 p-2">Cloud Platforms (AWS, GCP, Azure)</span>
-                            <span class="badge badge-default m-1 p-2">Agile Delivery (Scrum, Kanban)</span>
-                        </article>
-                    </div>
+            <ul class="contact">
+                <li>
+                    <i class="fa fa-envelope" aria-hidden="true"></i>
+                    <a href="mailto:marc.wissenbach@proton.me">marc.wissenbach@proton.me</a>
+                </li>
+                <li>
+                    <i class="fa fa-mobile" aria-hidden="true"></i>
+                    <a href="tel:+4915158719143">+49 151 58719143</a>
+                </li>
+                <li>
+                    <i class="fa fa-map-marker" aria-hidden="true"></i>
+                    <address>
+                        Johannisthaler Chaussee 289<br>12351 Berlin
+                    </address>
+                </li>
+            </ul>
+            <button class="print-btn" type="button" id="print-resume">Als PDF drucken / Print</button>
+        </header>
+
+        <main class="layout">
+            <div class="primary">
+                <section class="card">
+                    <h2 class="section-header">
+                        <i class="fa fa-user fa-fw" aria-hidden="true"></i> Profil
+                    </h2>
+                    <p class="profile-text">Seit über 15 Jahren arbeite ich an der Schnittstelle von IT-Architektur, Beratung und technischer Führung im regulierten Banken- und Versicherungssektor – mit dem Fokus, Technologie und KI praxisnah im Unternehmensalltag einzusetzen.</p>
                 </section>
-                <section id="frameworks" class="row mt-4">
-                    <div class="col">
-                        <h2 class="text-uppercase section-header">
-                            <i class="fa fa-cubes fa-fw" aria-hidden="true"></i> Schwerpunkte
-                        </h2>
-                    </div>
+
+                <section id="work" class="card">
+                    <h2 class="section-header">
+                        <i class="fa fa-building fa-fw" aria-hidden="true"></i> Berufliches
+                    </h2>
                 </section>
-                <section id="tools" class="row mt-4">
-                    <div class="col">
-                        <h2 class="text-uppercase section-header">
-                            <i class="fa fa-wrench fa-fw" aria-hidden="true"></i> Tools
-                        </h2>
-                    </div>
-                </section>
-                <section class="row mt-4">
-                    <div class="col">
-                        <h2 class="text-uppercase section-header">
-                            <i class="fa fa-bookmark fa-fw" aria-hidden="true"></i> Zertifizierungen
-                        </h2>
-                        <article class="p-3">
-                            <div class="alert alert-info mb-4" role="alert">
-                                <small>
-                                    <i class="fa fa-check-square fa-fw" aria-hidden="true"></i>
-                                    Certified ScrumMaster (CSM), Scrum Alliance (2018)
-                                </small>
-                            </div>
-                            <div class="alert alert-info mb-4" role="alert">
-                                <small>
-                                    <i class="fa fa-check-square fa-fw" aria-hidden="true"></i>
-                                    Blockchain Developer Nanodegree, Udacity (2021)
-                                </small>
-                            </div>
-                            <div class="alert alert-info mb-4" role="alert">
-                                <small>
-                                    <i class="fa fa-check-square fa-fw" aria-hidden="true"></i>
-                                    Front-End Web Developer Nanodegree, Udacity (2017)
-                                </small>
-                            </div>
-                            <div class="alert alert-info" role="alert">
-                                <small>
-                                    <i class="fa fa-check-square fa-fw" aria-hidden="true"></i>
-                                    Geprüfter Java Entwickler, Hamburger Akademie für Fernstudien (2010–2011)
-                                </small>
-                            </div>
-                        </article>
-                    </div>
-                </section>
-                <section class="row mt-4">
-                    <div class="col">
-                        <h2 class="text-uppercase section-header">
-                            <i class="fa fa-globe fa-fw" aria-hidden="true"></i> Sprachen
-                        </h2>
-                        <article class="p-3">
-                            <div class="row mb-3">
-                                <div class="col-5">
-                                    Deutsch
-                                </div>
-                                <div class="col-7">
-                                    <i class="fa fa-star" aria-hidden="true"></i>
-                                    <i class="fa fa-star" aria-hidden="true"></i>
-                                    <i class="fa fa-star" aria-hidden="true"></i>
-                                    <i class="fa fa-star" aria-hidden="true"></i>
-                                    <i class="fa fa-star" aria-hidden="true"></i>
-                                </div>
-                            </div>
-                            <div class="row">
-                                <div class="col-5">
-                                    Englisch
-                                </div>
-                                <div class="col-7">
-                                    <i class="fa fa-star" aria-hidden="true"></i>
-                                    <i class="fa fa-star" aria-hidden="true"></i>
-                                    <i class="fa fa-star" aria-hidden="true"></i>
-                                    <i class="fa fa-star" aria-hidden="true"></i>
-                                    <i class="fa fa-star-o" aria-hidden="true"></i>
-                                </div>
-                            </div>
-                        </article>
-                    </div>
-                </section>
-                <section class="row mt-4">
-                    <div class="col">
-                        <h2 class="text-uppercase section-header">
-                            <i class="fa fa-users fa-fw" aria-hidden="true"></i> Netzwerke
-                        </h2>
-                        <article class="p-3">
-                            <h5 class="mb-4">
-                                <i class="fa fa-github-square fa-fw" aria-hidden="true"></i>
-                                <a href="https://github.com/MarcGue" target="_blank" rel="noopener">GitHub</a>
-                            </h5>
-                            <h5 class="mb-4">
-                                <i class="fa fa-linkedin-square fa-fw" aria-hidden="true"></i>
-                                <a href="https://www.linkedin.com/in/marc-wissenbach/" target="_blank" rel="noopener">LinkedIn</a>
-                            </h5>
-                            <h5>
-                                <i class="fa fa-xing-square fa-fw" aria-hidden="true"></i>
-                                <a href="https://www.xing.com/profile/Marc_Wissenbach2/cv" target="_blank" rel="noopener">Xing</a>
-                            </h5>
-                        </article>
-                    </div>
+
+                <section id="education" class="card">
+                    <h2 class="section-header">
+                        <i class="fa fa-university fa-fw" aria-hidden="true"></i> Weiterbildungen
+                    </h2>
                 </section>
             </div>
-        </div>
-        <footer class="row">
-            <div class="col w-100 header p-3"></div>
-        </footer>
+
+            <aside class="sidebar">
+                <section class="card">
+                    <h2 class="section-header">
+                        <i class="fa fa-keyboard-o fa-fw" aria-hidden="true"></i> Kompetenzen
+                    </h2>
+                    <article class="badge-list">
+                        <span class="badge">IT Strategy &amp; Technology Leadership</span>
+                        <span class="badge">AI Transformation &amp; Agent Workflows (OpenAI, Claude, Grok, n8n)</span>
+                        <span class="badge">Enterprise Architecture</span>
+                        <span class="badge">Technical Product Ownership</span>
+                        <span class="badge">Banking &amp; Insurance IT (DACH)</span>
+                        <span class="badge">Cloud Platforms (AWS, GCP, Azure)</span>
+                        <span class="badge">Agile Delivery (Scrum, Kanban)</span>
+                    </article>
+                </section>
+
+                <section id="frameworks" class="card">
+                    <h2 class="section-header">
+                        <i class="fa fa-cubes fa-fw" aria-hidden="true"></i> Schwerpunkte
+                    </h2>
+                </section>
+
+                <section id="tools" class="card">
+                    <h2 class="section-header">
+                        <i class="fa fa-wrench fa-fw" aria-hidden="true"></i> Tools
+                    </h2>
+                </section>
+
+                <section class="card">
+                    <h2 class="section-header">
+                        <i class="fa fa-bookmark fa-fw" aria-hidden="true"></i> Zertifizierungen
+                    </h2>
+                    <ul class="cert-list">
+                        <li>Certified ScrumMaster (CSM), Scrum Alliance (2018)</li>
+                        <li>Blockchain Developer Nanodegree, Udacity (2021)</li>
+                        <li>Front-End Web Developer Nanodegree, Udacity (2017)</li>
+                        <li>Geprüfter Java Entwickler, Hamburger Akademie für Fernstudien (2010–2011)</li>
+                    </ul>
+                </section>
+
+                <section class="card">
+                    <h2 class="section-header">
+                        <i class="fa fa-globe fa-fw" aria-hidden="true"></i> Sprachen
+                    </h2>
+                    <ul class="language-list">
+                        <li>
+                            <span>Deutsch</span>
+                            <span class="stars" aria-label="Muttersprache">
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                            </span>
+                        </li>
+                        <li>
+                            <span>Englisch</span>
+                            <span class="stars" aria-label="Verhandlungssicher">
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star-o" aria-hidden="true"></i>
+                            </span>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="card">
+                    <h2 class="section-header">
+                        <i class="fa fa-users fa-fw" aria-hidden="true"></i> Netzwerke
+                    </h2>
+                    <ul class="network-list">
+                        <li>
+                            <i class="fa fa-github-square fa-fw" aria-hidden="true"></i>
+                            <a href="https://github.com/MarcGue" target="_blank" rel="noopener">GitHub</a>
+                        </li>
+                        <li>
+                            <i class="fa fa-linkedin-square fa-fw" aria-hidden="true"></i>
+                            <a href="https://www.linkedin.com/in/marc-wissenbach/" target="_blank" rel="noopener">LinkedIn</a>
+                        </li>
+                        <li>
+                            <i class="fa fa-xing-square fa-fw" aria-hidden="true"></i>
+                            <a href="https://www.xing.com/profile/Marc_Wissenbach2/cv" target="_blank" rel="noopener">Xing</a>
+                        </li>
+                    </ul>
+                </section>
+            </aside>
+        </main>
     </div>
 
-    <!-- jQuery first, then Tether, then Bootstrap JS. -->
     <script src="https://code.jquery.com/jquery-3.1.1.slim.min.js" integrity="sha384-A7FZj7v+d/sdmMqp/nOQwliLvUsJfDHW+k9Omg/a/EheAdgtzNs3hpfag6Ed950n"
         crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/tether/1.4.0/js/tether.min.js" integrity="sha384-DztdAPBWPRXSA/3eYEEUWrWCy7G5KFbe8fFjk5JAIxUYHKkDx6Qin1DkWx51bBrb"
-        crossorigin="anonymous"></script>
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-alpha.6/js/bootstrap.min.js" integrity="sha384-vBWWzlZJ8ea9aCX4pEW3rVHjgjt7zpkNpZk+02D9phzyeVkE+jo0ieGizqPLForn"
-        crossorigin="anonymous"></script>
-
-    <!-- My own JavaScript file -->
     <script src="js/resumeBuilder.js"></script>
 </body>
 
