@@ -57,6 +57,10 @@
         color: #1E2530 !important;
     }
 
+    .contact a {
+        text-decoration: none !important;
+    }
+
     .block {
         margin-top: 4.4mm;
     }
