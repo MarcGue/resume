@@ -1,87 +1,179 @@
+@page {
+    size: A4;
+    margin: 0;
+}
+
 @media print {
+    html,
     body {
-        font-family: 'Montserrat', sans-serif;
-        font-size: 0.8rem;
+        background: #fff !important;
+        color: #1E2530 !important;
+        font-size: 10pt;
+        line-height: 1.38;
         -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
     }
+
+    .top-bar {
+        height: 7px;
+    }
+
+    .sheet {
+        width: 210mm;
+        min-height: 297mm;
+        margin: 0;
+        border: 0;
+        padding: 9mm 11mm 10mm;
+    }
+
+    .print-btn,
+    .print-btn * {
+        display: none !important;
+    }
+
+    .hero {
+        grid-template-columns: 1.35fr 0.85fr;
+        gap: 4mm 7mm;
+        padding-bottom: 4.5mm;
+    }
+
+    .hero-side {
+        padding-left: 5mm;
+        border-left: 1px solid #D4DBE6;
+    }
+
     h1 {
-        font-size: 1.25rem;
+        font-size: 20pt;
     }
-    h2 {
-        font-size: 1.2rem;
+
+    .headline,
+    .eyebrow {
+        font-size: 9pt;
     }
-    h3 {
-        font-size: 1.15rem;
+
+    .contact a,
+    .contact span {
+        min-height: 0;
+        color: #1E2530 !important;
     }
-    h4 {
-        font-size: 1rem;
+
+    .contact a {
+        text-decoration: none !important;
     }
-    h5 {
-        font-size: 0.95rem;
+
+    .block {
+        margin-top: 4.4mm;
     }
-    h6 {
-        font-size: 0.9rem;
+
+    .section-title {
+        margin-bottom: 2.6mm;
+        padding-bottom: 1.4mm;
+        font-size: 9.5pt;
     }
-    .col-md-1,
-    .col-md-2,
-    .col-md-3,
-    .col-md-4,
-    .col-md-5,
-    .col-md-6,
-    .col-md-7,
-    .col-md-8,
-    .col-md-9,
-    .col-md-10,
-    .col-md-11,
-    .col-md-12 {
-        float: left;
+
+    .block p {
+        margin-bottom: 2.2mm;
     }
-    .col-md-12 {
-        width: 100%;
+
+    .kpi-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 2.4mm;
     }
-    .col-md-11 {
-        width: 91.66666667%;
+
+    .skill-grid,
+    .cert-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 2.4mm;
     }
-    .col-md-10 {
-        width: 83.33333333%;
+
+    .split-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 7mm;
     }
-    .col-md-9 {
-        width: 75%;
+
+    .cert-span {
+        grid-column: 1 / -1;
     }
-    .col-md-8 {
-        width: 66.66666667%;
+
+    .kpi-card,
+    .info-card,
+    .job,
+    .kv-list div,
+    .volunteer-list li {
+        break-inside: avoid;
+        page-break-inside: avoid;
     }
-    .col-md-7 {
-        width: 58.33333333%;
+
+    .kpi-card,
+    .info-card {
+        padding: 2.2mm 2.4mm;
     }
-    .col-md-6 {
-        width: 50%;
+
+    .kpi-card strong,
+    .info-card h3,
+    .job h3,
+    .volunteer-list h3,
+    .kv-list dt {
+        font-size: 9.4pt;
     }
-    .col-md-5 {
-        width: 41.66666667%;
+
+    .kpi-card span,
+    .info-card p,
+    .job li,
+    .job-meta,
+    .volunteer-list p,
+    .kv-list dd {
+        font-size: 8.7pt;
     }
-    .col-md-4 {
-        width: 33.33333333%;
+
+    .job {
+        padding: 0 0 2.6mm;
     }
-    .col-md-3 {
-        width: 25%;
+
+    .job + .job,
+    .print-continue .job:first-of-type {
+        padding-top: 2.6mm;
     }
-    .col-md-2 {
-        width: 16.66666667%;
+
+    .job ul {
+        margin-top: 1.4mm;
     }
-    .col-md-1 {
-        width: 8.33333333%;
+
+    .job li + li {
+        margin-top: 0.8mm;
     }
-    .header {
-        background-color: #2f393b;
-        color: #fff;
+
+    .print-continue {
+        break-before: page;
+        page-break-before: always;
+        padding-top: 8mm;
     }
-    .header a {
-        text-decoration: none;
-        color: #fff;
-        cursor: pointer;
+
+    .print-running-header,
+    .print-continue-title {
+        display: block;
     }
-    .section-header {
-        border-bottom: 1px solid #eee;
+
+    .print-running-header {
+        margin: 0 0 3.5mm;
+        color: #2A4370;
+        font-size: 8.4pt;
+        font-weight: 700;
+        letter-spacing: 0.02em;
+    }
+
+    .print-continue-title {
+        margin-bottom: 3mm;
+    }
+
+    .experience > .section-title,
+    .experience > .job {
+        break-after: avoid;
+        page-break-after: avoid;
+    }
+
+    a {
+        color: #1E2530 !important;
+        text-decoration: none !important;
     }
 }
