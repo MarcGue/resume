@@ -147,6 +147,11 @@
         color: #1B2A4A !important;
     }
 
+    .proficiency {
+        color: #1a1f2b !important;
+        font-size: 8.5pt;
+    }
+
     .entry-dates,
     .profile-text,
     .entry-body {
