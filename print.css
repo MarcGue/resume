@@ -1,22 +1,29 @@
 @page {
     size: A4;
-    margin: 12mm 12mm 14mm;
+    margin: 0;
 }
 
 @media print {
     html,
     body {
         background: #fff !important;
-        color: #1a1f2b !important;
-        font-size: 10.5pt;
-        line-height: 1.45;
+        color: #1E2530 !important;
+        font-size: 10pt;
+        line-height: 1.38;
         -webkit-print-color-adjust: exact;
         print-color-adjust: exact;
     }
 
-    .page {
-        width: 100%;
+    .top-bar {
+        height: 7px;
+    }
+
+    .sheet {
+        width: 210mm;
+        min-height: 297mm;
         margin: 0;
+        border: 0;
+        padding: 9mm 11mm 10mm;
     }
 
     .print-btn,
@@ -24,148 +31,145 @@
         display: none !important;
     }
 
-    .hero,
-    .card {
-        box-shadow: none !important;
-        border-radius: 0;
-    }
-
     .hero {
-        background: #fff !important;
-        color: #1B2A4A !important;
-        border-bottom: 2px solid #1B2A4A;
-        padding: 0 0 8mm;
-        display: grid;
-        grid-template-columns: 1.4fr 0.9fr;
-        gap: 4mm 8mm;
+        grid-template-columns: 1.35fr 0.85fr;
+        gap: 4mm 7mm;
+        padding-bottom: 4.5mm;
     }
 
-    .eyebrow,
-    .headline,
-    .contact i,
-    .contact a,
-    .contact address {
-        color: #1B2A4A !important;
+    .hero-side {
+        padding-left: 5mm;
+        border-left: 1px solid #D4DBE6;
     }
 
     h1 {
         font-size: 20pt;
-        color: #1B2A4A;
     }
 
-    .headline {
-        font-size: 10pt;
+    .headline,
+    .eyebrow {
+        font-size: 9pt;
     }
 
-    .contact {
-        margin-top: 0;
-        gap: 1.5mm;
-    }
-
-    .contact a {
+    .contact a,
+    .contact span {
         min-height: 0;
+        color: #1E2530 !important;
     }
 
-    .layout {
-        display: grid;
-        grid-template-columns: 1.55fr 0.85fr;
-        gap: 6mm;
-        margin-top: 6mm;
+    .block {
+        margin-top: 4.4mm;
     }
 
-    .card {
-        background: #fff !important;
-        border: 0;
-        padding: 0 0 4mm;
-        break-inside: auto;
-        page-break-inside: auto;
+    .section-title {
+        margin-bottom: 2.6mm;
+        padding-bottom: 1.4mm;
+        font-size: 9.5pt;
     }
 
-    .sidebar .card {
+    .block p {
+        margin-bottom: 2.2mm;
+    }
+
+    .kpi-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 2.4mm;
+    }
+
+    .skill-grid,
+    .cert-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 2.4mm;
+    }
+
+    .split-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 7mm;
+    }
+
+    .cert-span {
+        grid-column: 1 / -1;
+    }
+
+    .kpi-card,
+    .info-card,
+    .job,
+    .kv-list div,
+    .volunteer-list li {
         break-inside: avoid;
         page-break-inside: avoid;
     }
 
-    .card + .card,
-    .primary .card + .card,
-    .sidebar .card + .card {
-        margin-top: 4mm;
+    .kpi-card,
+    .info-card {
+        padding: 2.2mm 2.4mm;
     }
 
-    .section-header,
-    h2,
-    h3 {
+    .kpi-card strong,
+    .info-card h3,
+    .job h3,
+    .volunteer-list h3,
+    .kv-list dt {
+        font-size: 9.4pt;
+    }
+
+    .kpi-card span,
+    .info-card p,
+    .job li,
+    .job-meta,
+    .volunteer-list p,
+    .kv-list dd {
+        font-size: 8.7pt;
+    }
+
+    .job {
+        padding: 0 0 2.6mm;
+    }
+
+    .job + .job,
+    .print-continue .job:first-of-type {
+        padding-top: 2.6mm;
+    }
+
+    .job ul {
+        margin-top: 1.4mm;
+    }
+
+    .job li + li {
+        margin-top: 0.8mm;
+    }
+
+    .print-continue {
+        break-before: page;
+        page-break-before: always;
+        padding-top: 8mm;
+    }
+
+    .print-running-header,
+    .print-continue-title {
+        display: block;
+    }
+
+    .print-running-header {
+        margin: 0 0 3.5mm;
+        color: #2A4370;
+        font-size: 8.4pt;
+        font-weight: 700;
+        letter-spacing: 0.02em;
+    }
+
+    .print-continue-title {
+        margin-bottom: 3mm;
+    }
+
+    .experience > .section-title,
+    .experience > .job {
         break-after: avoid;
         page-break-after: avoid;
-    }
-
-    .section-header {
-        color: #1B2A4A !important;
-        border-bottom-color: #1B2A4A;
-        font-size: 10pt;
-    }
-
-    .entry,
-    .cert-list li,
-    .language-list li,
-    .network-list li,
-    .badge,
-    #education .section-header {
-        break-inside: avoid;
-        page-break-inside: avoid;
-    }
-
-    .entry + .entry {
-        border-top: 0;
-        padding-top: 3.5mm;
-    }
-
-    .network-list li {
-        padding: 1mm 0;
-    }
-
-    .network-list a {
-        min-height: 0;
-        color: #1B2A4A !important;
-    }
-
-    #education {
-        break-inside: avoid;
-        page-break-inside: avoid;
-    }
-
-    #education .section-header,
-    #education .entry:first-of-type {
-        break-after: avoid;
-        page-break-after: avoid;
-    }
-
-    .entry h3,
-    .entry-org,
-    .network-list a,
-    .stars {
-        color: #1B2A4A !important;
-    }
-
-    .proficiency {
-        color: #1a1f2b !important;
-        font-size: 8.5pt;
-    }
-
-    .entry-dates,
-    .profile-text,
-    .entry-body {
-        color: #1a1f2b !important;
     }
 
     a {
-        color: #1a1f2b !important;
+        color: #1E2530 !important;
         text-decoration: none !important;
-    }
-
-    .badge {
-        background: #eef2f7 !important;
-        color: #1B2A4A !important;
-        border: 1px solid #d5dbe6;
     }
 }
