@@ -115,6 +115,20 @@
         page-break-inside: avoid;
     }
 
+    .entry + .entry {
+        border-top: 0;
+        padding-top: 3.5mm;
+    }
+
+    .network-list li {
+        padding: 1mm 0;
+    }
+
+    .network-list a {
+        min-height: 0;
+        color: #1B2A4A !important;
+    }
+
     #education {
         break-inside: avoid;
         page-break-inside: avoid;
